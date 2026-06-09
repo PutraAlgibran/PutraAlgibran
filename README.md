@@ -1,4 +1,4 @@
-### Hi there, I'm Putra! 👋
+### Hi there, I'm Al Gibran! 👋
 
 **Backend & Network Infrastructure Enthusiast**
 
